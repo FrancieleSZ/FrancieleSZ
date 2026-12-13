@@ -11,9 +11,7 @@
   <img src="https://img.shields.io/badge/Em%20busca%20de%20est%C3%A1gio-%23fbcfe8?style=for-the-badge" alt="Em busca de estágio" />
   <br/><br/>
   <a href="https://www.linkedin.com/in/franciele-souza-developer"><img src="https://img.shields.io/badge/LinkedIn-ec4899?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://wa.me/5511917217364"><img src="https://img.shields.io/badge/WhatsApp-a78bfa?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="https://francielesz.github.io/FrancieleSZ/"><img src="https://img.shields.io/badge/Meu%20portf%C3%B3lio-f472b6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
-# Franciele Souza de Jesus
 
 **Estudante de Ciência da Computação | Desenvolvedora Back-end em formação**
 
