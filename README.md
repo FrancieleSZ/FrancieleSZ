@@ -83,7 +83,9 @@ Projeto acadêmico de banco de dados com levantamento de requisitos, regras de n
 ### 🌷 [Salão dos Primos — documentação e implementação](https://github.com/FrancieleSZ/Salao-dos-primos)
 **MySQL · SQL · Modelagem Relacional**
 
-Projeto acadêmico com documentação de requisitos, modelo relacional, dicionário de dados, script SQL, massa de dados fictícia e consultas gerenciais.\n\n[![Conhecer projeto Salão dos Primos](https://img.shields.io/badge/%F0%9F%8C%B7%20Conhecer%20projeto-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Salao-dos-primos)
+Projeto acadêmico com documentação de requisitos, modelo relacional, dicionário de dados, script SQL, massa de dados fictícia e consultas gerenciais.
+
+[![Conhecer projeto Salão dos Primos](https://img.shields.io/badge/%F0%9F%8C%B7%20Conhecer%20projeto-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Salao-dos-primos)
 
 <div align="center">
   <a href="https://francielesz.github.io/FrancieleSZ/"><b>💌 Conheça também meu portfólio ✨</b></a>
