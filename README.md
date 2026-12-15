@@ -59,7 +59,7 @@ Tenho desenvolvido projetos acadêmicos e pessoais para praticar programação, 
 ### 💰 [Budgeting AI](https://github.com/FrancieleSZ/Budgeting.ai)
 **Java · Spring Boot · Spring AI · MySQL**
 
-API de controle financeiro para registrar e consultar transações por endpoints REST e por voz. O projeto reúne integração com ferramentas de IA, resumo de gastos por categoria, validações de domínio, tratamento de erros e testes automatizados.
+API de controle financeiro para registrar e consultar transações por endpoints REST e por voz. O projeto reúne integração com ferramentas de IA, resumo de gastos por categoria, validações de domínio, tratamento de erros e testes automatizados.\n\n[![Conhecer projeto Budgeting AI](https://img.shields.io/badge/%F0%9F%92%97%20Conhecer%20projeto-ec4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Budgeting.ai)
 
 ### 🛍️🌸 [Sistema de Loja de Vendas](https://github.com/FrancieleSZ/Store-Management-System-Python-MySQL-)
 **Python · MySQL**
@@ -83,7 +83,7 @@ Projeto acadêmico de banco de dados com levantamento de requisitos, regras de n
 ### 🌷 [Salão dos Primos — documentação e implementação](https://github.com/FrancieleSZ/Salao-dos-primos)
 **MySQL · SQL · Modelagem Relacional**
 
-Projeto acadêmico com documentação de requisitos, modelo relacional, dicionário de dados, script SQL, massa de dados fictícia e consultas gerenciais.
+Projeto acadêmico com documentação de requisitos, modelo relacional, dicionário de dados, script SQL, massa de dados fictícia e consultas gerenciais.\n\n[![Conhecer projeto Salão dos Primos](https://img.shields.io/badge/%F0%9F%8C%B7%20Conhecer%20projeto-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Salao-dos-primos)
 
 <div align="center">
   <a href="https://francielesz.github.io/FrancieleSZ/"><b>💌 Conheça também meu portfólio ✨</b></a>
