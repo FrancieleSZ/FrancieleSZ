@@ -70,7 +70,7 @@ API de controle financeiro que registra e consulta transações por endpoints RE
 
 Calculadora web com front-end integrado a uma API Java. Realiza operações matemáticas, incluindo porcentagem e números decimais, com tratamento para divisão por zero.
 
-[![Ver código da calculadora](https://img.shields.io/badge/%F0%9F%8E%80%20Ver%20projeto-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Calculadora) · [Testar aplicação](https://calculadora-hzw7.onrender.com/)
+[![Ver código da calculadora](https://img.shields.io/badge/%F0%9F%8E%80%20Ver%20projeto-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Calculadora) [![Testar aplicação](https://img.shields.io/badge/%E2%9C%A8%20Testar%20aplica%C3%A7%C3%A3o-f472b6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://calculadora-hzw7.onrender.com/)
 
 ### 🌷 [Salão dos Primos — documentação e implementação](https://github.com/FrancieleSZ/Salao-dos-primos)
 **MySQL · SQL · Modelagem Relacional**
