@@ -40,14 +40,12 @@ Tenho desenvolvido projetos acadêmicos e pessoais para aplicar conhecimentos de
 
 **💗 Linguagens**
 **Linguagens**
-- Java
-- Python
-- SQL
 
 ![Java](https://img.shields.io/badge/Java-f9a8d4?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-c4b5fd?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-f472b6?style=for-the-badge&logo=postgresql&logoColor=white)
-**Desenvolvimento**
+
+** Em desenvolvimento**
 - Spring Boot
 - Spring AI
 - APIs REST
@@ -56,8 +54,6 @@ Tenho desenvolvido projetos acadêmicos e pessoais para aplicar conhecimentos de
 
 **🧁 Ferramentas e bancos de dados**
 **Bancos de dados**
-- MySQL
-- PostgreSQL
 
 ![Git](https://img.shields.io/badge/Git-f9a8d4?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-c4b5fd?style=for-the-badge&logo=github&logoColor=white)
@@ -68,11 +64,7 @@ Tenho desenvolvido projetos acadêmicos e pessoais para aplicar conhecimentos de
 ![MySQL](https://img.shields.io/badge/MySQL-f9a8d4?style=for-the-badge&logo=mysql&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-c4b5fd?style=for-the-badge&logo=claude&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-f472b6?style=for-the-badge&logo=openai&logoColor=white)
-**Ferramentas**
-- Git e GitHub
-- IntelliJ IDEA
-- Visual Studio Code
-- Postman
+
 
 **🌱 No meu caderninho de estudos:** Spring Boot · Programação Orientada a Objetos · Estruturas de Dados · APIs REST
 ## Projetos em destaque
