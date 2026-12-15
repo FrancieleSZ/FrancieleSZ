@@ -56,36 +56,28 @@ Tenho desenvolvido projetos acadêmicos e pessoais para praticar programação, 
 
 ## 🐱✨ Projetinhos feitos com carinho
 
+Escolhi três projetos que mostram diferentes habilidades: desenvolvimento de API com IA, aplicação web com back-end Java e modelagem de banco de dados.
+
 ### 💰 [Budgeting AI](https://github.com/FrancieleSZ/Budgeting.ai)
 **Java · Spring Boot · Spring AI · MySQL**
 
-API de controle financeiro para registrar e consultar transações por endpoints REST e por voz. O projeto reúne integração com ferramentas de IA, resumo de gastos por categoria, validações de domínio, tratamento de erros e testes automatizados.\n\n[![Conhecer projeto Budgeting AI](https://img.shields.io/badge/%F0%9F%92%97%20Conhecer%20projeto-ec4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Budgeting.ai)
+API de controle financeiro que registra e consulta transações por endpoints REST e por voz. Inclui integração com IA, resumo de gastos por categoria, regras de validação, tratamento de erros e testes automatizados.
 
-### 🛍️🌸 [Sistema de Loja de Vendas](https://github.com/FrancieleSZ/Store-Management-System-Python-MySQL-)
-**Python · MySQL**
+[![Conhecer projeto Budgeting AI](https://img.shields.io/badge/%F0%9F%92%97%20Conhecer%20projeto-ec4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Budgeting.ai)
 
-Aplicação de terminal para registrar vendas, calcular valores com desconto, cadastrar e pesquisar funcionários e consultar relatórios.
+### 🧮 [Calculadora Web](https://github.com/FrancieleSZ/Calculadora)
+**Java · Spring Boot · HTML · CSS · JavaScript**
 
-[![Conhecer projeto da loja](https://img.shields.io/badge/%F0%9F%8C%B7%20Conhecer%20projeto-ec4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Store-Management-System-Python-MySQL-)
+Calculadora web com front-end integrado a uma API Java. Realiza operações matemáticas, incluindo porcentagem e números decimais, com tratamento para divisão por zero.
 
-### 📚🧸 [Sistema de Biblioteca](https://github.com/FrancieleSZ/Biblioteca)
-**Java · Maven · PostgreSQL · JDBC**
-
-Aplicação de terminal com pesquisa de livros, cadastro e autenticação de funcionários. Inclui hash de senhas com PBKDF2 e consultas parametrizadas. Outras funcionalidades, como empréstimos e devoluções, estão em desenvolvimento.
-
-[![Conhecer projeto da biblioteca](https://img.shields.io/badge/%F0%9F%8E%80%20Conhecer%20projeto-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Biblioteca)
-
-### 💇‍♀️ [Projeto Salão](https://github.com/FrancieleSZ/Salao)
-**SQL · MySQL · Modelagem de Dados**
-
-Projeto acadêmico de banco de dados com levantamento de requisitos, regras de negócio, modelagem de dados, normalização e consultas SQL para apoiar os processos de um salão.
+[![Ver código da calculadora](https://img.shields.io/badge/%F0%9F%8E%80%20Ver%20projeto-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Calculadora) · [Testar aplicação](https://calculadora-hzw7.onrender.com/)
 
 ### 🌷 [Salão dos Primos — documentação e implementação](https://github.com/FrancieleSZ/Salao-dos-primos)
 **MySQL · SQL · Modelagem Relacional**
 
-Projeto acadêmico com documentação de requisitos, modelo relacional, dicionário de dados, script SQL, massa de dados fictícia e consultas gerenciais.
+Projeto acadêmico baseado em um cenário real, com levantamento de requisitos, regras de negócio, modelo relacional, dicionário de dados, script SQL, dados fictícios e consultas gerenciais.
 
-[![Conhecer projeto Salão dos Primos](https://img.shields.io/badge/%F0%9F%8C%B7%20Conhecer%20projeto-a78bfa?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Salao-dos-primos)
+[![Conhecer projeto Salão dos Primos](https://img.shields.io/badge/%F0%9F%8C%B7%20Conhecer%20projeto-ec4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Salao-dos-primos)
 
 <div align="center">
   <a href="https://francielesz.github.io/FrancieleSZ/"><b>💌 Conheça também meu portfólio ✨</b></a>
