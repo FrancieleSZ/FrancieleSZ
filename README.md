@@ -80,7 +80,7 @@ Projeto acadêmico baseado em um cenário real, com levantamento de requisitos, 
 [![Conhecer projeto Salão dos Primos](https://img.shields.io/badge/%F0%9F%8C%B7%20Conhecer%20projeto-ec4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FrancieleSZ/Salao-dos-primos)
 
 <div align="center">
-  <a href="https://francielesz.github.io/FrancieleSZ/"><b>💌 Conheça também meu portfólio ✨</b></a>
+  <a href="https://francielesouza.vercel.app/"><b>💌 Conheça também meu portfólio ✨</b></a>
 </div>
 
 ---
